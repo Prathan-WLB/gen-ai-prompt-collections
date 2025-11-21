@@ -1,1 +1,1 @@
-# gen-ai-prompt-collections
+# Generative AI Prompt Collections
